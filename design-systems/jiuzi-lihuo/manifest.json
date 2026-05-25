@@ -1,0 +1,28 @@
+{
+  "id": "jiuzi-lihuo",
+  "name": "九紫离火",
+  "category": "metaphysical-culture",
+  "tone": ["热烈", "神秘", "喜庆", "雅致", "东方美学"],
+  "use_cases": ["国学文化", "品牌故事", "节庆活动", "文化艺术", "个人品牌", "时尚行业"],
+  "best_for": "both",
+  "font_primary": "思源宋体",
+  "font_fallback": ["苹方", "微软雅黑", "TencentSans"],
+  "palette": {
+    "graphic": {
+      "brand": "#9B30FF",
+      "brand_60": "#9B30FF @60%",
+      "deep": "#4B0082",
+      "warm_accent": "#FF4500",
+      "light_lavender": "#E8D5F5"
+    },
+    "typography": {
+      "accent": "#9B30FF",
+      "primary": "#3D2B1F",
+      "secondary": "#8B7355"
+    },
+    "chart_scale": ["#4B0082", "#6A0DAD", "#9B30FF", "#BA55D3", "#DDA0DD", "#E8D5F5"]
+  },
+  "primary_color": "#9B30FF",
+  "preview": "preview.png",
+  "source": "九紫离火运 - 九运离卦色系（2024-2043）"
+}

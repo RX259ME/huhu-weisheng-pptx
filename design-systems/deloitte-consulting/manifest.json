@@ -1,0 +1,19 @@
+{
+  "id": "deloitte-consulting",
+  "name": "德勤咨询风",
+  "category": "consulting",
+  "tone": ["严谨", "数据驱动", "国际范", "留白克制"],
+  "use_cases": ["战略汇报", "市场研究", "行业洞察", "董事会材料", "咨询交付物"],
+  "best_for": "PPTX",
+  "primary_color": "#86BC25",
+  "neutral_text": "#53565A",
+  "page_size": "A4 landscape (11.69 x 8.27 inch)",
+  "fonts": {
+    "latin": "Calibri",
+    "cjk": "思源黑体"
+  },
+  "source": "Deloitte Timesaver internal template (324 slides, 30 layouts)",
+  "layouts_count": 30,
+  "preview": "layouts/00-overview-grid.png",
+  "key_insight": "52% pages use only Title+Subtitle; 23% use Title+Chart; whitespace is the signature"
+}

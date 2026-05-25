@@ -1,0 +1,10 @@
+{
+  "id": "mcd-editorial",
+  "name": "麦当劳编辑风",
+  "category": "editorial",
+  "tone": ["暖", "强对比", "杂志感"],
+  "use_cases": ["品牌营销", "产品故事", "用户研究", "培训物料"],
+  "best_for": "both",
+  "primary_color": "#DA291C",
+  "preview": "preview.png"
+}

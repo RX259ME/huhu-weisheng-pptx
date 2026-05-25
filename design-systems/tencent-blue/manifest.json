@@ -1,0 +1,27 @@
+{
+  "id": "tencent-blue",
+  "name": "腾讯蓝官方版",
+  "category": "enterprise",
+  "tone": ["理性", "克制", "工程感", "官方"],
+  "use_cases": ["项目汇报", "经营复盘", "技术方案", "向上汇报", "对外发布"],
+  "best_for": "both",
+  "font_primary": "TencentSans",
+  "font_fallback": ["思源黑体", "苹方", "微软雅黑"],
+  "palette": {
+    "graphic": {
+      "brand": "#0052D9",
+      "brand_60": "#0052D9 @60%",
+      "deep": "#001D4D",
+      "light_gray": "#D8D7DF"
+    },
+    "typography": {
+      "accent": "#0052D9",
+      "primary": "#53585F",
+      "secondary": "#97A4AD"
+    },
+    "chart_scale": ["#003A99", "#0052D9", "#3D7BE3", "#6B9BEC", "#9CBDF3", "#CDDDF9"]
+  },
+  "primary_color": "#0052D9",
+  "preview": "preview.png",
+  "source": "腾讯官方品牌视觉规范 2026"
+}
